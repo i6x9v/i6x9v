@@ -49,3 +49,22 @@ Diploma in Programming
 Electrical Equipment Maintenance Technician
 
 ---
+
+
+---
+
+## 📬 Connect With Me
+
+<p align="left">
+  <a href="https://x.com/i6x9v">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
+  </a>
+  <a href="https://www.tiktok.com/@i6x9v">
+    <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" />
+  </a>
+  <a href="mailto:abdullah@ash32.com">
+    <img src="https://img.shields.io/badge/Email-6D28D9?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+---
