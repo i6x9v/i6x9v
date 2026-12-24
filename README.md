@@ -68,3 +68,13 @@ Electrical Equipment Maintenance Technician
 </p>
 
 ---
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=i6x9v&show_icons=true&theme=tokyonight&hide_border=true" />
+</p>
+
+---
