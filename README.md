@@ -89,3 +89,12 @@ Electrical Equipment Maintenance Technician
 - 🛸 Drone Technology
 
 ---
+
+
+---
+
+## 👀 Profile Views
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=i6x9v&color=8B5CF6&style=for-the-badge&label=PROFILE+VIEWS" />
+</p>
