@@ -78,3 +78,14 @@ Electrical Equipment Maintenance Technician
 </p>
 
 ---
+
+---
+
+## 📚 Currently Learning & Exploring
+
+- 🚀 Laravel
+- 💻 JavaScript
+- 🔗 API Development
+- 🛸 Drone Technology
+
+---
