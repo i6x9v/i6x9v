@@ -1,3 +1,5 @@
+<img src="ryvex-banner.png" width="100%" alt="Ryvex Banner">
+
 # Hi, I'm Abdullah (Ryvex) 👋
 
 - 🎓 Computer Engineering Student
